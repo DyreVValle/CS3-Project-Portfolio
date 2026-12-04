@@ -23,9 +23,9 @@ Your diagram should include:
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|Student  |  Represents a student who orders food from the canteen.| Allows students to browse the menu, place orders, and receive notifications. |
-|CanteenStaff  |  Represents the staff members who manage student orders.| Allows staff to view the queue, verify payments, and update order statuses. |
-| Order | Represents a student's food order. |  Stores order details, calculates the total amount, and assigns queue numbers.|
+| Student | Represents a student who orders food from the canteen. | Allows students to browse the menu, place orders, and receive notifications regarding updates on their order. |
+| CanteenStaff | Represents the staff members who manage student orders and serve them. | Allows staff to view the queue, verify payments, and update order statuses. |
+| Order | Represents a student's food order. | Stores order details, calculates the total price, and assigns queue numbers for each student. |
 
 #### B. Explain Your Relationships
 
