@@ -15,16 +15,11 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | Student | Uses the app to browse the canteen menu, place orders, and view queue status  |
+| 2 | Canteen Staff | Represents the Food Server and Cashier (prepares orders, verify prices, and update order statuses) |
+| 3 | Order | Records the specific food items requested by the student, total amount, and current status |
+| 4 | Menu Item | Represents an available food item along with its price and availability |
+| 5 | Payment | Tracks the transaction details, total cost, and payment method |
 
 ### Object Evaluation
 
