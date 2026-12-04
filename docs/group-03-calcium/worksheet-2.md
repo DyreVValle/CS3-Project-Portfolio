@@ -43,14 +43,12 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
-| 5 | | | |
-| 6 | | | |
-| 7 | | | |
-| 8 | | | |
+| 1 | Student | Browses |  Menu Item |
+| 2 | Student | Places/Submits | Order |
+| 3 | Student | Settles/Pays | Payment |
+| 4 | Canteen staff | Prepares/Updates | Order |
+| 5 | Canteen staff | Veriifes | Payment |
+
 
 ---
 
@@ -62,8 +60,8 @@ Not every object needs to become a class. Choose only the objects that are impor
 
 | No. | Class | What does it represent? |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
+| 1 | Student | Represents the scholar/customer picking up the order |
+| 2 | CanteenStaff | Represents the food server and cashier, managing orders and verifying payments. |
 | 3 | | |
 | 4 | | |
 | 5 | | |
