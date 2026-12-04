@@ -101,6 +101,33 @@ Allows scholars to view the menu, submit food orders, pay, and receive pickup no
 
 ### Class No. 2
 
+**Class Name:** CanteenStaff
+
+**Purpose:**  
+Enables food servers and cashiers to view incoming orders, verify payments, and update queue status
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+|staffID |Unique identifier for the canteen personnel |
+|name |Name of the staff member |
+|role |Role of the staff member (Food Server or Cashier) |
+| | |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+|viewQueue() |Displays incoming orders arranged chronologically by time of request |
+|verifyPayment() | Confirms whether online or cash payment matches the total price|
+| updateOrderStatus()|Marks an order as "Preparing" or "Ready for Pickup" to trigger notifications    |
+| | |
+
+---
+
+### Class No. 3
+
 **Class Name:** __________________________________
 
 **Purpose:**  
