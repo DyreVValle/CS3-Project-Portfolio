@@ -158,25 +158,25 @@ Stores information about each food item/delicacy offered by the canteen
 **Class Name:** Order
 
 **Purpose:**  
-Records a student's food request, including the selected items, total amount, queue number, and preparation status
+Records a student's food request, including the total amount, queue number, and preparation status
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
 | orderID | Unique number identifying each order |
-| items | List of MenuItem objects selected by the student |
-| totalAmount | Total cost of all items in the order |
+| queueNumber | The order's position in the live canteen queue |
+| totalAmount | Total cost of all menu items in the order |
 | status | Current state of the order ("Pending", "Preparing", or "Ready for Pickup") |
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| addItem() | Adds a selected menu item to the order |
-| removeItem() | Removes a menu item from the order before it is submitted |
-| computeTotal() | Calculates the total price of all items in the order |
-| getQueueNumber() | Shows the order's current position in the live queue |
+| calculateTotal() | Computes the total price of all menu items in the order |
+| assignQueuePosition() | Gives the order a queue number based on the time it was submitted |
+| notifyStudent() | Alerts the student when the order's status changes or is ready for pickup |
+| | |
 
 ---
 
@@ -193,20 +193,20 @@ Tracks the payment made by the student for a specific order, whether online or i
 |---|---|
 | paymentID | Unique number identifying each payment |
 | orderID | Reference to the order being paid for |
-| amountPaid | Amount of money given by the student |
 | paymentMethod | Method used to pay (Online or Cash) |
+| amountPaid | Amount of money given by the student |
+| isPaid | Boolean status (true/false) indicating if the order has been fully paid |
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| processPayment() | Records the student's payment for the order |
-| computeChange() | Calculates the change to be given for cash payments |
-| generateReceipt() | Creates a receipt showing the order and payment details |
+| processOnlinePayment() | Handles the student's online payment and returns whether it was successful |
+| confirmCashPayment() | Marks the order as paid once the cashier receives the cash payment |
+| | |
 | | |
 
 ---
-
 
 
 **Additional Classes:** Add another copy of the Class Analysis section for each additional class you identify.
