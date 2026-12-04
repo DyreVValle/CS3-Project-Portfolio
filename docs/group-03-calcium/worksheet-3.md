@@ -31,7 +31,9 @@ Your diagram should include:
 
 | Relationship | Explanation |
 |---|---|
-|  |  |
+| Association ( Student -> Order ) | A student can place multiple orders, while each order belongs to one student. |
+| Association ( CanteenStaff -> Order ) | Canteen staff view, prepare, and update the status of orders in the queue. |
+| Aggregation ( Order <- MenuItem ) | An order groups menu items together, though items remain on the menu independently. |
 |  |  |
 |  |  |
 
