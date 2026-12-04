@@ -74,27 +74,27 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** __________________________________
+**Class Name:** Student
 
 **Purpose:**  
-__________________________________________________
+Allows scholars to view the menu, submit food orders, pay, and receive pickup notifications 
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
+| studentID|Unique school ID number identifying the student |
+|name | Full name of the student placing the order|
+|activeOrderID | Reference to the student's current ongoing order|
 | | |
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
+|browseMenu() | Displays the list of available canteen food items and prices|
+| placeOrder()|Submits selected menu items to create a new Order in the live queue |
+|receiveNotification() | Alerts the student when their food is ready for pickup|
 | | |
 
 ---
