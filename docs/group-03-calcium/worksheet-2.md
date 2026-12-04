@@ -62,9 +62,9 @@ Not every object needs to become a class. Choose only the objects that are impor
 |:---:|---|---|
 | 1 | Student | Represents the scholar/customer picking up the order |
 | 2 | CanteenStaff | Represents the food server and cashier, managing orders and verifying payments. |
-| 3 | | |
-| 4 | | |
-| 5 | | |
+| 3 | MenuItem | Represents an individual food item or delicacy listed on the canteen menu |
+| 4 | Order | Represents a student's complete request, queue position, and preparation status 
+| 5 | Payment | Represents the final transaction for your order (online or cash) |
 
 ---
 
