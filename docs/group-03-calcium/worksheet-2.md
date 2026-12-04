@@ -128,26 +128,26 @@ Enables food servers and cashiers to view incoming orders, verify payments, and 
 
 ### Class No. 3
 
-**Class Name:** __________________________________
+**Class Name:** MenuItem
 
 **Purpose:**  
-__________________________________________________
+Stores information about each food item/delicacy offered by the canteen
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+| itemID| Unique code for the food item|
+|itemName |Name of the dish, snack, or drink |
+|price |Cost of a single serving of the item |
+| isAvailable|Boolean status (true/false) indicating if the item is currently in stock |
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
+|updateAvailability() | Changes the item's status when it runs out or is restocked|
+|updatePrice() |Modifies the listed price of the food item |
 | | |
 | | |
 
