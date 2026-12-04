@@ -39,4 +39,4 @@ Your diagram should include:
 
 #### C. Overall Design Explanation
 
-Explain briefly how your classes work together in your proposed system.
+The Student browses the MenuItems and places an Order which consists of one or more MenuItems and is assigned a queue number and a total amount. Every Order has a Payment which is paid by the Student either online or cash . The CanteenStaff checks whether the Payment is equal to the total of the order . The CanteenStaff then prepares the Order and updates its status, notifying the Student when the food is ready for collection.
