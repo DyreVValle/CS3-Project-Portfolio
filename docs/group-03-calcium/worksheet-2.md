@@ -140,12 +140,11 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
-| 5 | | | | |
-| 6 | | | | |
+| 1 | Student | Association | Order | A Student interacts with the system to create and submit an Order, and receives updates from it. |
+| 2 | CanteenStaff | Association | Order | CanteenStaff view, prepare, and update the status of an Order in the queue. |
+| 3 | Order | Aggregation | MenuItem | An Order groups together one or more MenuItem objects, though each MenuItem continues to exist independently on the menu even if an order is completed or canceled. |
+| 4 | Order | Composition | Payment | A Payment belongs strictly to a specific Order and cannot exist meaningfully in the system without an Order to pay for. |
+| 5 | CanteenStaff | Association | Payment | The cashier (CanteenStaff) checks and verifies the Payment to ensure the correct amount was paid. |
 
 ### Relationship Types
 
